@@ -1,33 +1,78 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мини-справочник терминов</title>
+  <title>Основы веб-разработки — Якорная навигация</title>
   <link rel="stylesheet" href="./styles/style.css">
 </head>
-<body>
+<body id="top">
   <header class="header">
-    <h1>Мини-справочник веб-разработчика</h1>
-    <nav>
-      <a href="">HTML</a>
-      <a href="">CSS</a>
-      <a href="">Accessibility</a>
+    <a class="header__logo" href="#top" lang="en">WEB GUIDE</a>
+    <nav class="header__nav" aria-label="Навигация по разделам">
+      <ul class="header__menu">
+        <li><a class="header__link" href="#html" lang="en">HTML</a></li>
+        <li><a class="header__link" href="#css" lang="en">CSS</a></li>
+        <li><a class="header__link" href="#js" lang="en">JavaScript</a></li>
+        <li><a class="header__link" href="#a11y" lang="en">Accessibility</a></li>
+        <li><a class="header__link" href="#contacts">Контакты</a></li>
+      </ul>
     </nav>
   </header>
-  <main>
-    <section class="term">
-      <h2>HTML</h2>
-      <p>HyperText Markup Language — язык разметки документов.</p>
+
+  <main class="main">
+    <section class="intro">
+      <h1 class="intro__title">Справочник по фронтенд-разработке</h1>
+      <p class="intro__text">
+        Учебная страница с примерами использования атрибутов <code lang="en">lang</code>, <code lang="en">id</code> и якорных ссылок для быстрого перехода между разделами.
+      </p>
     </section>
-    <section class="term">
-      <h2>CSS</h2>
-      <p>Cascading Style Sheets — язык описания внешнего вида документа.</p>
+
+    <section class="section" id="html">
+      <h2 class="section__title" lang="en">HTML</h2>
+      <p class="section__text">
+        Язык разметки гипертекста (<span lang="en">HyperText Markup Language</span>) задаёт смысловую структуру веб-страницы с помощью тегов и атрибутов.
+      </p>
+      <a class="section__top-link" href="#top">Наверх ↑</a>
     </section>
-    <section class="term">
-      <h2>Accessibility</h2>
-      <p>Accessibility означает доступность цифрового продукта для разных пользователей.</p>
+
+    <section class="section" id="css">
+      <h2 class="section__title" lang="en">CSS</h2>
+      <p class="section__text">
+        Каскадные таблицы стилей (<span lang="en">Cascading Style Sheets</span>) отвечают за оформление, сетку, цвета и адаптивность интерфейса.
+      </p>
+      <a class="section__top-link" href="#top">Наверх ↑</a>
+    </section>
+
+    <section class="section" id="js">
+      <h2 class="section__title" lang="en">JavaScript</h2>
+      <p class="section__text">
+        Язык программирования, который добавляет странице интерактивность, обработку событий и работу с данными (<span lang="en">DOM API</span> и <span lang="en">Fetch</span>).
+      </p>
+      <a class="section__top-link" href="#top">Наверх ↑</a>
+    </section>
+
+    <section class="section" id="a11y">
+      <h2 class="section__title" lang="en">Accessibility</h2>
+      <p class="section__text">
+        Доступность (<span lang="en">Web Accessibility</span>) обеспечивает удобство работы с сайтом для всех пользователей, включая людей, использующих программы чтения с экрана (<span lang="en">screen readers</span>).
+      </p>
+      <a class="section__top-link" href="#top">Наверх ↑</a>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2 class="section__title">Контакты</h2>
+      <address class="section__address">
+        Почта для вопросов:
+        <a class="section__email" href="mailto:student@example.com">student@example.com</a>
+      </address>
+      <a class="section__top-link" href="#top">Наверх ↑</a>
     </section>
   </main>
+
+  <footer class="footer">
+    <p class="footer__copy">© 2026 Учебный проект ПЗ №10</p>
+    <a class="footer__top" href="#top">Вернуться в начало страницы ↑</a>
+  </footer>
 </body>
 </html>
